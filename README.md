@@ -5,6 +5,8 @@
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Live-brightgreen?style=for-the-badge)
 
+<img width="1226" height="2274" alt="celo-sepolia blockscout com_tx_0x6ca846871958a9890692480d2721d0c51eff5ee82fd98174b2ed823f466e9d60" src="https://github.com/user-attachments/assets/5d644ce9-5047-45e4-9f87-22285065c24a" />
+
 > **Secure your digital legacy with blockchain technology** 🔐
 
 A decentralized smart contract system that allows users to create tamper-proof digital wills and manage inheritance distribution on the Ethereum blockchain. No intermediaries, no legal complexities - just pure blockchain-powered inheritance management.
