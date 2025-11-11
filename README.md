@@ -50,7 +50,7 @@ DigitalWill is a revolutionary smart contract that transforms traditional inheri
 
 **Live Contract Address**: `0xB731332EF8Ab5bd7623D76177b7e8455A03F6727`
 
-🔗 **[View on Sourcify](https://repo.sourcify.dev/11142220/0xB731332EF8Ab5bd7623D76177b7e8455A03F6727)**
+🔗 *https://repo.sourcify.dev/11142220/0xB731332EF8Ab5bd7623D76177b7e8455A03F6727*
 
 *Network*: Ethereum Mainnet (Chain ID: 11142220)
 
